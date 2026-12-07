@@ -1,0 +1,8 @@
+{
+  "name": "cc-handover-codex",
+  "owner": { "name": "t04dJ14n9" },
+  "allowCrossMarketplaceDependenciesOn": ["openai-codex"],
+  "plugins": [
+    { "name": "cc-handover-codex", "source": "./", "description": "Hand refused Claude sessions to Codex." }
+  ]
+}

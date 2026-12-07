@@ -1,0 +1,7 @@
+{
+  "name": "cc-handover-codex",
+  "version": "0.2.0",
+  "description": "Hand a Claude Code session over to Codex on a safeguard refusal or usage limit.",
+  "license": "MIT",
+  "dependencies": [{ "name": "codex", "version": "^1.0" }]
+}

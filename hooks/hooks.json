@@ -1,0 +1,17 @@
+{
+  "description": "Notice safeguard refusals and usage limits at the end of a turn.",
+  "hooks": {
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/refusal_detect.py\"", "timeout": 5 }] }
+    ],
+    "StopFailure": [
+      {
+        "matcher": "rate_limit|invalid_request",
+        "hooks": [{ "type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/refusal_detect.py\"", "timeout": 5 }]
+      }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/refusal_detect.py\"", "timeout": 5 }] }
+    ]
+  }
+}
